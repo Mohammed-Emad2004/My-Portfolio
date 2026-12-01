@@ -105,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
             let pointerInside = false;
             let renderedMouseX, renderedMouseY;
             let hoveringInteractive = false;
-            const interactiveSelector = 'a, button, .tech-chip, .project-card, .category-card, .social-link, .about-card, .about-chip, .avatar-card';
+            const interactiveSelector = 'a, button, .tech-chip, .project-card, .category-card, .social-link, .about-card, .avatar-card';
 
             function stop() {
                 cancelAnimationFrame(frame);
@@ -489,7 +489,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }, observerOptions);
 
             const animatables = document.querySelectorAll(
-                '.skill-bar, .project-card, .edu-card, .contact-card, .timeline-item, .category-card, .scroll-reveal, .about-card, .about-chip'
+                '.skill-bar, .project-card, .edu-card, .contact-card, .timeline-item, .category-card, .scroll-reveal, .about-card'
             );
             animatables.forEach(el => observer.observe(el));
         }
@@ -705,9 +705,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 finePointer.removeEventListener('change', resetPointer);
             };
 
-            // Section links should enter the portfolio directly, including #hero.
+            // Section and project links should enter the portfolio directly.
             const initialTarget = document.getElementById(window.location.hash.slice(1));
-            if (initialTarget?.matches('main section[id]')) dismiss(loader, initialTarget, cleanup);
+            if (initialTarget?.matches('main section[id], main .project-card[id]')) dismiss(loader, initialTarget, cleanup);
         }
 
         return { init, enter: (target) => enterPortfolio?.(undefined, target) };

@@ -32,13 +32,13 @@
     <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- External CSS -->
-    <link rel="stylesheet" href="css/style.css?v=review-20261008">
+    <link rel="stylesheet" href="css/style.css?v=20261202">
     <link rel="stylesheet" href="css/brand-motion.css?v=review-20261008">
 
     <noscript>
         <style>
             .skill-bar, .project-card, .edu-card, .contact-card, .timeline-item,
-            .category-card, .scroll-reveal, .about-card, .about-chip {
+            .category-card, .scroll-reveal, .about-card {
                 opacity: 1 !important;
                 transform: none !important;
                 animation: none !important;
@@ -71,7 +71,7 @@
     </noscript>
 
     <!-- External JavaScript -->
-    <script src="js/script.js?v=review-20261008" defer></script>
+    <script src="js/script.js?v=20261202" defer></script>
 </head>
 
 <body class="intro-active">
@@ -238,36 +238,24 @@
                     Currently working as a <strong>Data Engineer at DEPI</strong> (Digital Egypt Pioneers Initiative), with previous experience building scalable services as a <strong>Backend AI Engineer at Fly Rank</strong> and completing an intensive FinTech program at <strong>CIB Egypt with a 98.9% score</strong>. I also participate in AI hackathons, deliver technical sessions, and mentor aspiring tech talent at DECI.
                 </p>
 
-                <div class="about-stats-chips">
-                    <div class="about-chip">
-                        <span class="chip-icon">⚙️</span>
-                        <div>
-                            <strong>Engineering Focus</strong>
-                            <small>Data Systems, AI & Distributed Software</small>
-                        </div>
+                <dl class="about-highlights">
+                    <div>
+                        <dt>Engineering Focus</dt>
+                        <dd>Data systems, AI, and distributed software</dd>
                     </div>
-                    <div class="about-chip">
-                        <span class="chip-icon">⚡</span>
-                        <div>
-                            <strong>DEPI & Fly Rank</strong>
-                            <small>Data & Backend AI Intern</small>
-                        </div>
+                    <div>
+                        <dt>DEPI &amp; Fly Rank</dt>
+                        <dd>Data engineering and backend AI internships</dd>
                     </div>
-                    <div class="about-chip">
-                        <span class="chip-icon">🏆</span>
-                        <div>
-                            <strong>Upper Egypt AI Hackathon</strong>
-                            <small>Product-Driven AI Innovation</small>
-                        </div>
+                    <div>
+                        <dt>Upper Egypt AI Hackathon</dt>
+                        <dd>Computer vision for edge devices</dd>
                     </div>
-                    <div class="about-chip">
-                        <span class="chip-icon">📈</span>
-                        <div>
-                            <strong>CIB FinTech 98.9%</strong>
-                            <small>Top Performing Program Intern</small>
-                        </div>
+                    <div>
+                        <dt>CIB FinTech Program</dt>
+                        <dd>98.9% program score</dd>
                     </div>
-                </div>
+                </dl>
             </div>
 
             <div class="about-visuals">
@@ -718,21 +706,10 @@
             <div class="timeline-item" style="animation-delay: 0.05s;">
                 <div class="timeline-dot"></div>
                 <div class="job-card">
-                    <div class="job-header">
-                        <div>
-                            <div class="job-title">Hackathon Participant</div>
-                            <div class="job-company">NASA Space Apps Challenge</div>
-                        </div>
-                        <div class="job-badge hackathon-job-badge">🚀 HACKATHON</div>
-                    </div>
-                    <div class="job-date">Nov. 2026 | Assiut, Egypt</div>
-                    <div class="job-description">Worked with my team on <a class="entry-link" href="#projects">Earth Trend Detective</a>,
-                        a web app for exploring long-term changes in land surface temperature and vegetation around Hurghada, Egypt.</div>
-                    <div class="job-highlights">
-                        <span class="highlight-chip">Earth Observation</span>
-                        <span class="highlight-chip">Geospatial Analytics</span>
-                        <span class="highlight-chip">Data Visualization</span>
-                    </div>
+                    <h3 class="job-title">NASA Space Apps Challenge</h3>
+                    <p class="job-date">Participant · Nov. 2026 · Assiut, Egypt</p>
+                    <p class="job-description">Worked with my team on <a class="entry-link" href="#earth-trend-detective">Earth Trend Detective</a>,
+                        a web app for exploring satellite observations around Hurghada, Egypt.</p>
                 </div>
             </div>
 
@@ -783,21 +760,10 @@
             <div class="timeline-item" style="animation-delay: 0.25s;">
                 <div class="timeline-dot"></div>
                 <div class="job-card">
-                    <div class="job-header">
-                        <div>
-                            <div class="job-title">AI Innovator & Hackathon Competitor</div>
-                            <div class="job-company">Upper Egypt AI Hackathon (Ready For Tomorrow)</div>
-                        </div>
-                        <div class="job-badge hackathon-job-badge">🏆 HACKATHON</div>
-                    </div>
-                    <div class="job-date">2026 | Assiut, Egypt</div>
-                    <div class="job-description">Competed in Upper Egypt's premier AI Hackathon under the theme "Turn your AI idea into a real product!". Architected and prototyped an edge-deployable AI solution, integrating computer vision models and presenting the technical architecture and business viability to industry judges.</div>
-                    <div class="job-highlights">
-                        <span class="highlight-chip">AI Prototyping</span>
-                        <span class="highlight-chip">Edge AI</span>
-                        <span class="highlight-chip">Computer Vision</span>
-                        <span class="highlight-chip">Pitching & Product Strategy</span>
-                    </div>
+                    <h3 class="job-title">Upper Egypt AI Hackathon</h3>
+                    <p class="job-date">Ready For Tomorrow · 2026 · Assiut, Egypt</p>
+                    <p class="job-description">Designed and prototyped a computer vision system for edge devices.
+                        Presented the technical design and business case to industry judges.</p>
                 </div>
             </div>
 
@@ -846,157 +812,81 @@
 
     <!-- Projects Section -->
     <section class="projects" id="projects">
-        <div class="projects-header-wrapper">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-badge-tag">
-                <span>⭐</span> Curated Highlights • 14+ Projects Built
-            </div>
-        </div>
-        <p class="projects-intro-subtitle">
-            Showcasing <strong>8 featured projects</strong> across data engineering, analytics, AI, and backend development.
-            An additional collection of <strong>14+ open-source projects, tools, and algorithms</strong> is maintained on GitHub.
-        </p>
+        <h2 class="section-title">Featured Projects</h2>
 
         <div class="projects-grid">
-            <div class="project-card" style="animation-delay: 0s;">
-                <div class="project-emoji" aria-hidden="true">🌍</div>
-                <div class="project-name">Earth Trend Detective</div>
-                <div class="project-description">Built with my team for the NASA Space Apps Challenge. The app explores
-                    7.3 million Earth observation records from 2003 to 2024 through interactive maps, monthly trend charts,
-                    and comparisons between historical periods.</div>
-                <div class="project-tech">
-                    <span class="tech-tag">FastAPI</span>
-                    <span class="tech-tag">SQL Server</span>
-                    <span class="tech-tag">React</span>
-                    <span class="tech-tag">TypeScript</span>
+            <article class="project-card project-feature" id="earth-trend-detective">
+                <div>
+                    <p class="project-event">NASA Space Apps Challenge · 2026</p>
+                    <h3 class="project-name">Earth Trend Detective</h3>
+                    <p class="project-description">My team built this app to study land surface temperature and vegetation around Hurghada, Egypt.
+                        It uses 7.3 million Earth observation records from 2003–2024 to map observations, chart monthly trends, and compare historical periods.</p>
+                    <p class="project-tech">FastAPI · SQL Server · React · TypeScript</p>
+                    <div class="project-source">
+                        <a class="entry-link" href="https://github.com/Mohammed-Emad2004/Earth-Trend-Detective"
+                            aria-label="View Earth Trend Detective on GitHub">View on GitHub</a>
+                    </div>
                 </div>
-                <div class="project-source">
-                    <a class="entry-link" href="https://github.com/Mohammed-Emad2004/Earth-Trend-Detective"
-                        aria-label="View Earth Trend Detective on GitHub">View on GitHub</a>
-                </div>
-            </div>
+                <img class="project-preview" src="images/earth-trend-results.png"
+                    alt="EarthTrend Lab results showing a monthly land surface temperature chart and trend statistics"
+                    width="1920" height="1080" loading="lazy" decoding="async">
+            </article>
 
             <div class="project-card" style="animation-delay: 0s;">
-                <div class="project-emoji">👁️</div>
-                <div class="project-name">Eyra – AI Assistive Vision</div>
+                <h3 class="project-name">Eyra – AI Assistive Vision</h3>
                 <div class="project-description">Real-time computer vision pipeline for the visually impaired, combining
                     YOLOv8 object detection with EasyOCR text recognition and offline TTS audio feedback at sub-second
                     latency.</div>
-                <div class="project-tech">
-                    <span class="tech-tag">YOLOv8</span>
-                    <span class="tech-tag">OpenCV</span>
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Edge AI</span>
-                </div>
+                <p class="project-tech">YOLOv8 · OpenCV · Python · Edge AI</p>
             </div>
 
             <div class="project-card" style="animation-delay: 0.1s;">
-                <div class="project-emoji">💳</div>
-                <div class="project-name">Usage Metering & Billing</div>
+                <h3 class="project-name">Usage Metering &amp; Billing</h3>
                 <div class="project-description">Scalable SaaS metering engine featuring real-time event ingestion,
                     tenant-scoped idempotency, LLM token cost computation, and automated Stripe subscription billing.
                 </div>
-                <div class="project-tech">
-                    <span class="tech-tag">FastAPI</span>
-                    <span class="tech-tag">Stripe API</span>
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">REST APIs</span>
-                </div>
+                <p class="project-tech">FastAPI · Stripe API · Python · REST APIs</p>
             </div>
 
             <div class="project-card" style="animation-delay: 0.2s;">
-                <div class="project-emoji">📊</div>
-                <div class="project-name">Sales Analytics Dashboard</div>
+                <h3 class="project-name">Sales Analytics Dashboard</h3>
                 <div class="project-description">Engineered automated data cleaning pipeline and designed interactive
                     Power BI dashboards tracking business KPIs, revenue trends, and performance metrics.</div>
-                <div class="project-tech">
-                    <span class="tech-tag">Power BI</span>
-                    <span class="tech-tag">SQL</span>
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Analytics</span>
-                </div>
+                <p class="project-tech">Power BI · SQL · Python · Analytics</p>
             </div>
 
             <div class="project-card" style="animation-delay: 0.3s;">
-                <div class="project-emoji">❤️</div>
-                <div class="project-name">Heart Disease Prediction</div>
+                <h3 class="project-name">Heart Disease Prediction</h3>
                 <div class="project-description">End-to-end ML classification pipeline with data preprocessing, feature
                     engineering, and cross-validation using Scikit-learn for medical diagnostics.</div>
-                <div class="project-tech">
-                    <span class="tech-tag">Scikit-learn</span>
-                    <span class="tech-tag">Pandas</span>
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">ML</span>
-                </div>
+                <p class="project-tech">Scikit-learn · Pandas · Python · ML</p>
             </div>
 
             <div class="project-card" style="animation-delay: 0.4s;">
-                <div class="project-emoji">🔤</div>
-                <div class="project-name">Motorix Programming Language</div>
+                <h3 class="project-name">Motorix Programming Language</h3>
                 <div class="project-description">Custom language interpreter inspired by C++ syntax with lexical
                     analysis, abstract syntax tree parsing, and comprehensive syntax validation.</div>
-                <div class="project-tech">
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Parsing</span>
-                    <span class="tech-tag">Compilers</span>
-                </div>
+                <p class="project-tech">Python · Parsing · Compilers</p>
             </div>
 
             <div class="project-card" style="animation-delay: 0.5s;">
-                <div class="project-emoji">🗂️</div>
-                <div class="project-name">FAT File System Simulator</div>
+                <h3 class="project-name">FAT File System Simulator</h3>
                 <div class="project-description">OS file system simulator implementing memory block allocation,
                     directory structures, and file read/write operations with full CRUD functionality.</div>
-                <div class="project-tech">
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">OS Concepts</span>
-                    <span class="tech-tag">Systems</span>
-                </div>
+                <p class="project-tech">Python · OS Concepts · Systems</p>
             </div>
 
             <div class="project-card" style="animation-delay: 0.6s;">
-                <div class="project-emoji">✈️</div>
-                <div class="project-name">Egypt Tourism Platform</div>
+                <h3 class="project-name">Egypt Tourism Platform</h3>
                 <div class="project-description">Dynamic Flask web application with scalable MySQL schema, secure CRUD
                     operations, and multilingual navigation for tourism management.</div>
-                <div class="project-tech">
-                    <span class="tech-tag">Flask</span>
-                    <span class="tech-tag">MySQL</span>
-                    <span class="tech-tag">Web Dev</span>
-                </div>
+                <p class="project-tech">Flask · MySQL · Web Development</p>
             </div>
         </div>
 
-        <!-- GitHub 14+ Projects Showcase Banner -->
-        <div class="github-showcase-banner">
-            <div class="github-showcase-glow"></div>
-            <div class="github-showcase-content">
-                <div class="github-showcase-badge">
-                    <span>🐙</span>
-                    <span>14+ Open Source Repositories</span>
-                </div>
-                <h3 class="github-showcase-title">Looking for More? Explore All 14+ Projects on GitHub</h3>
-                <p class="github-showcase-desc">
-                    Beyond these featured projects, explore my complete catalog of 14+ repositories—including distributed ETL pipelines, deep learning experiments, custom compilers, system simulators, and full-stack services.
-                </p>
-                <div class="github-showcase-tags">
-                    <span class="gh-tag">Data Engineering</span>
-                    <span class="gh-tag">Computer Vision</span>
-                    <span class="gh-tag">FastAPI & Microservices</span>
-                    <span class="gh-tag">Algorithms & DSA</span>
-                    <span class="gh-tag">Research Prototyping</span>
-                </div>
-            </div>
-            <div class="github-showcase-action">
-                <a href="https://github.com/Mohammed-Emad2004" target="_blank" rel="noopener noreferrer" class="btn btn-github-showcase">
-                    <span>Explore GitHub Repositories (14+)</span>
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="7" y1="17" x2="17" y2="7"></line>
-                        <polyline points="7 7 17 7 17 17"></polyline>
-                    </svg>
-                </a>
-            </div>
-        </div>
+        <p class="projects-more">
+            <a class="entry-link" href="https://github.com/Mohammed-Emad2004?tab=repositories">Browse all repositories on GitHub</a>
+        </p>
     </section>
 
     <!-- Education Section -->
