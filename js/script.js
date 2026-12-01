@@ -713,6 +713,28 @@ document.addEventListener('DOMContentLoaded', () => {
         return { init, enter: (target) => enterPortfolio?.(undefined, target) };
     })();
 
+    const projectsLink = document.querySelector('.projects-link');
+    let openingProjects = false;
+    projectsLink?.addEventListener('click', event => {
+        const modifiedClick = event.metaKey || event.ctrlKey || event.shiftKey || event.altKey;
+        if (event.defaultPrevented || event.button !== 0 || modifiedClick || motionPreference.matches || !projectsLink.animate) return;
+
+        event.preventDefault();
+        if (openingProjects) return;
+
+        openingProjects = true;
+        const press = projectsLink.animate([
+            { transform: 'translateY(2px) scale(0.975)', offset: 0.35 },
+            { transform: 'translateY(0) scale(1)' }
+        ], { duration: 230, easing: 'ease-out' });
+
+        const openProjects = () => {
+            openingProjects = false;
+            window.location.assign(projectsLink.href);
+        };
+        press.finished.then(openProjects, openProjects);
+    });
+
     AgeCalculator.init();
     LoadingScreen.init();
     CustomCursor.init();

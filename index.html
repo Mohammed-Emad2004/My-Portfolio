@@ -32,7 +32,7 @@
     <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- External CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20261202">
+    <link rel="stylesheet" href="css/style.css?v=20261202-about">
     <link rel="stylesheet" href="css/brand-motion.css?v=review-20261008">
 
     <noscript>
@@ -71,7 +71,7 @@
     </noscript>
 
     <!-- External JavaScript -->
-    <script src="js/script.js?v=20261202" defer></script>
+    <script src="js/script.js?v=20261202-about" defer></script>
 </head>
 
 <body class="intro-active">
@@ -229,13 +229,17 @@
 
         <div class="about-grid">
             <div class="about-narrative">
-                <div class="about-badge">💡 Passion & Engineering</div>
                 <h3 class="about-heading">Transforming Data into Scalable Intelligence & Real-World Impact</h3>
                 <p class="about-text">
                     I am a <strong>Data Engineer & AI Specialist</strong> focused on building reliable data platforms, intelligent backend systems, and production-ready AI solutions. My work combines engineering rigor with practical innovation—from designing high-throughput ETL/ELT pipelines and real-time streaming architectures to deploying edge computer vision and Generative AI systems.
                 </p>
                 <p class="about-text">
                     Currently working as a <strong>Data Engineer at DEPI</strong> (Digital Egypt Pioneers Initiative), with previous experience building scalable services as a <strong>Backend AI Engineer at Fly Rank</strong> and completing an intensive FinTech program at <strong>CIB Egypt with a 98.9% score</strong>. I also participate in AI hackathons, deliver technical sessions, and mentor aspiring tech talent at DECI.
+                </p>
+                <p class="about-text">
+                    At the <strong>2026 NASA Space Apps Challenge</strong> in Assiut, my team and I built
+                    <a class="entry-link" href="#earth-trend-detective">Earth Trend Detective</a>. We used satellite records to explore
+                    how land surface temperature and vegetation changed around Hurghada, Egypt.
                 </p>
 
                 <dl class="about-highlights">
@@ -265,7 +269,6 @@
                     <div class="about-card-inner">
                         <div class="about-img-container">
                             <img src="images/mohammed-hackathon.webp" alt="Mohammed Emad at Upper Egypt AI Hackathon" class="about-img" width="140" height="160" loading="lazy" decoding="async">
-                            <span class="img-badge hackathon-badge">🏆 Upper Egypt AI Hackathon</span>
                         </div>
                         <div class="about-card-info">
                             <h4>Ready For Tomorrow</h4>
@@ -280,7 +283,6 @@
                     <div class="about-card-inner">
                         <div class="about-img-container">
                             <img src="images/mohammed-speaker.webp" alt="Mohammed Emad Presenting on Stage" class="about-img" width="140" height="160" loading="lazy" decoding="async">
-                            <span class="img-badge speaker-badge">🎙️ Tech Speaker & Pitching</span>
                         </div>
                         <div class="about-card-info">
                             <h4>Leadership & Public Speaking</h4>
@@ -706,8 +708,13 @@
             <div class="timeline-item" style="animation-delay: 0.05s;">
                 <div class="timeline-dot"></div>
                 <div class="job-card">
-                    <h3 class="job-title">NASA Space Apps Challenge</h3>
-                    <p class="job-date">Participant · Nov. 2026 · Assiut, Egypt</p>
+                    <div class="job-header">
+                        <div>
+                            <h3 class="job-title">NASA Space Apps Challenge</h3>
+                            <p class="job-date">Participant · Nov. 2026 · Assiut, Egypt</p>
+                        </div>
+                        <span class="job-type">Hackathon</span>
+                    </div>
                     <p class="job-description">Worked with my team on <a class="entry-link" href="#earth-trend-detective">Earth Trend Detective</a>,
                         a web app for exploring satellite observations around Hurghada, Egypt.</p>
                 </div>
@@ -760,8 +767,13 @@
             <div class="timeline-item" style="animation-delay: 0.25s;">
                 <div class="timeline-dot"></div>
                 <div class="job-card">
-                    <h3 class="job-title">Upper Egypt AI Hackathon</h3>
-                    <p class="job-date">Ready For Tomorrow · 2026 · Assiut, Egypt</p>
+                    <div class="job-header">
+                        <div>
+                            <h3 class="job-title">Upper Egypt AI Hackathon</h3>
+                            <p class="job-date">Ready For Tomorrow · 2026 · Assiut, Egypt</p>
+                        </div>
+                        <span class="job-type">Hackathon</span>
+                    </div>
                     <p class="job-description">Designed and prototyped a computer vision system for edge devices.
                         Presented the technical design and business case to industry judges.</p>
                 </div>
@@ -885,7 +897,7 @@
         </div>
 
         <p class="projects-more">
-            <a class="entry-link" href="https://github.com/Mohammed-Emad2004?tab=repositories">Explore all 15 projects on GitHub</a>
+            <a class="btn btn-primary projects-link" href="https://github.com/Mohammed-Emad2004?tab=repositories">Explore all 15 projects on GitHub</a>
         </p>
     </section>
 
