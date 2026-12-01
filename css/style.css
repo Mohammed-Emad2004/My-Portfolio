@@ -1062,6 +1062,21 @@
             font-size: 0.95rem;
         }
 
+        .entry-link {
+            color: var(--accent-cyan);
+            font-weight: 700;
+            text-underline-offset: 0.2em;
+        }
+
+        .entry-link:hover {
+            color: var(--text-primary);
+        }
+
+        .entry-link:focus-visible {
+            outline: 2px solid var(--accent-cyan);
+            outline-offset: 3px;
+        }
+
         .job-highlights {
             display: flex;
             flex-wrap: wrap;
@@ -1173,6 +1188,10 @@
             display: flex;
             flex-wrap: wrap;
             gap: 0.5rem;
+        }
+
+        .project-source {
+            margin-top: 1rem;
         }
 
         .tech-tag {
